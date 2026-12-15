@@ -1,5 +1,10 @@
 # Peer Agent
 
+> [!NOTE]
+> Development of Peer Agent has been discontinued. It is superseded by the
+> [Pi team extensions](https://github.com/hirak99/pi-arnab-extensions), which
+> provide agent-to-agent messaging, team coordination, and a web console.
+
 Meant to be used by agents from any harness: delegate execution to a cheaper
 agent to save tokens, have a weaker agent execute while a stronger peer validates
 its plans, or let two agents challenge, verify, and cross-check each other's ideas.
